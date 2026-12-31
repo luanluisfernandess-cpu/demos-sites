@@ -1,0 +1,109 @@
+{
+  "nome": "Teles Barbearia",
+  "slug": "teles-barbearia-demo",
+  "nicho": "salao-beleza",
+  "cidade": "Araruama",
+  "estado": "RJ",
+  "telefone": "22992188714",
+  "whatsapp": "22992188714",
+  "email": null,
+  "endereco": "R. Júlio de Castilho - Mutirão, Araruama - RJ, 28981-045",
+  "cep": null,
+  "instagram": "",
+  "facebook": null,
+  "googleMaps": null,
+  "headline": "Teles Barbearia — Beleza que valoriza sua essência em Araruama",
+  "subheadline": "Cabelo, unha, sobrancelha e estética com profissionais especializados. Agende seu horário pelo WhatsApp e venha se cuidar!",
+  "sobre": "No Teles Barbearia, acreditamos que beleza é sobre se sentir bem na própria pele. Nossa equipe une técnica, tendência e escuta atenta para entregar resultados que valorizam quem você é — sem padronizar, sem pressa. Trabalhamos com produtos profissionais de alta performance e ambiente climatizado, pensado para seu conforto. Seu momento de autocuidado começa aqui.",
+  "servicos": [
+    {
+      "nome": "Corte Feminino",
+      "descricao": "Corte + lavagem + finalização",
+      "preco": "A partir de R$ 80",
+      "icone": "scissors"
+    },
+    {
+      "nome": "Coloração Completa",
+      "descricao": "Tintura + tratamento + corte",
+      "preco": "A partir de R$ 180",
+      "icone": "palette"
+    },
+    {
+      "nome": "Manicure/Pedicure",
+      "descricao": "Unhas + hidratação + esmaltação",
+      "preco": "A partir de R$ 45",
+      "icone": "sparkles"
+    },
+    {
+      "nome": "Sobrancelha Design",
+      "descricao": "Design + henna + depilação egípcia",
+      "preco": "A partir de R$ 50",
+      "icone": "eye"
+    }
+  ],
+  "diferenciais": [
+    {
+      "titulo": "Produtos Profissionais",
+      "descricao": "Wella, L'Oréal, Kerastase — só o melhor para seu cabelo",
+      "icone": "gem"
+    },
+    {
+      "titulo": "Especialistas por Área",
+      "descricao": "Cada profissional foca no que faz de melhor",
+      "icone": "award"
+    },
+    {
+      "titulo": "Agendamento Fácil",
+      "descricao": "WhatsApp direto, confirmação automática, lembrete no dia",
+      "icone": "calendar-check"
+    },
+    {
+      "titulo": "Ambiente Relaxante",
+      "descricao": "Música suave, café/chá, climatizado — sua pausa do dia a dia",
+      "icone": "coffee"
+    }
+  ],
+  "depoimentos": [
+    {
+      "nome": "Carla M.",
+      "texto": "Finalmente um salão que ouve o que eu quero! Minha cor ficou exatamente como pedi, cabelo saudável e brilhante.",
+      "avaliacao": 5
+    },
+    {
+      "nome": "Fernanda R.",
+      "texto": "Equipe maravilhosa, ambiente limpíssimo, preço justo. Minha sobrancelha nunca ficou tão perfeita.",
+      "avaliacao": 5
+    },
+    {
+      "nome": "Juliana K.",
+      "texto": "Levei minha mãe no dia das mães e as duas amamos. Atendimento humanizado, sem pressa. Recomendo de olhos fechados.",
+      "avaliacao": 5
+    }
+  ],
+  "horario": {
+    "semana": "Ter-Sex: 9h-19h",
+    "sabado": "Sáb: 8h-16h",
+    "domingo": "Fechado",
+    "observacao": "Agende com antecedência para horários de pico"
+  },
+  "fotos": {
+    "capa": "https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1200&q=80",
+    "galeria": [
+      "https://images.unsplash.com/photo-1522338140262-f46f5913618a?w=800&q=80",
+      "https://images.unsplash.com/photo-1595476108010-4d1f1f4b7b4b?w=800&q=80",
+      "https://images.unsplash.com/photo-1600334129128-685c5582fd35?w=800&q=80"
+    ]
+  },
+  "corPrimaria": "#ec4899",
+  "keywords": [
+    "salão de beleza",
+    "cabeleireiro",
+    "manicure",
+    "sobrancelha",
+    "Araruama"
+  ],
+  "fotosIlustrativas": true,
+  "depoimentosExemplo": true,
+  "metaTitle": "Teles Barbearia — Salão de Beleza em Araruama",
+  "metaDescription": "Cabelo, unha, sobrancelha e estética com profissionais especializados. Agende seu horário pelo WhatsApp e venha se cuidar!"
+}
