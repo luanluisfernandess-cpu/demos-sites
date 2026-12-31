@@ -1,0 +1,86 @@
+name: Deploy Demo to Vercel
+
+on:
+  workflow_dispatch:
+    inputs:
+      cliente_nome:
+        description: 'Nome do cliente (ex: Pizzaria do Zé)'
+        required: true
+        type: string
+      cliente_telefone:
+        description: 'Telefone com DDD (ex: 21999999999)'
+        required: true
+        type: string
+      cliente_cidade:
+        description: 'Cidade (ex: Araruama)'
+        required: true
+        type: string
+      cliente_nicho:
+        description: 'Nicho (restaurante, salao-beleza, academia, clinica, prestador-servico, imobiliaria, comercio-varejo, outro)'
+        required: true
+        type: string
+      cliente_endereco:
+        description: 'Endereço completo (opcional)'
+        required: false
+        type: string
+      cliente_instagram:
+        description: 'Instagram @usuario ou URL (opcional)'
+        required: false
+        type: string
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Generate demo data
+        run: |
+          npm run demo -- \
+            --nome "${{ github.event.inputs.cliente_nome }}" \
+            --telefone "${{ github.event.inputs.cliente_telefone }}" \
+            --cidade "${{ github.event.inputs.cliente_cidade }}" \
+            --nicho "${{ github.event.inputs.cliente_nicho }}" \
+            ${{
+              github.event.inputs.cliente_endereco &&
+              '--endereco "' + github.event.inputs.cliente_endereco + '"'
+            }} \
+            ${{
+              github.event.inputs.cliente_instagram &&
+              '--instagram "' + github.event.inputs.cliente_instagram + '"'
+            }}
+
+      - name: Build
+        run: npm run build
+
+      - name: Deploy to Vercel
+        uses: amondnet/vercel-action@v25
+        if: env.VERCEL_TOKEN != ''
+        with:
+          vercel-token: ${{ secrets.VERCEL_TOKEN }}
+          vercel-org-id: ${{ secrets.VERCEL_ORG_ID }}
+          vercel-project-id: ${{ secrets.VERCEL_PROJECT_ID }}
+          vercel-args: '--prod'
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+
+      - name: Output deployment URL
+        if: env.VERCEL_TOKEN != ''
+        run: |
+          echo "✅ Demo deployed!"
+          echo "🔗 URL: https://${{ github.event.inputs.cliente_nome | lower | replace(' ', '-') }}-demo.vercel.app"
